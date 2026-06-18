@@ -1,0 +1,14 @@
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\bin\Debug\net9.0\Teste_Calculadora.exe
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\bin\Debug\net9.0\Teste_Calculadora.deps.json
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\bin\Debug\net9.0\Teste_Calculadora.runtimeconfig.json
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\bin\Debug\net9.0\Teste_Calculadora.dll
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\bin\Debug\net9.0\Teste_Calculadora.pdb
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\obj\Debug\net9.0\Teste_Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\obj\Debug\net9.0\Teste_Calculadora.AssemblyInfoInputs.cache
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\obj\Debug\net9.0\Teste_Calculadora.AssemblyInfo.cs
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\obj\Debug\net9.0\Teste_Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\obj\Debug\net9.0\Teste_Calculadora.dll
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\obj\Debug\net9.0\refint\Teste_Calculadora.dll
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\obj\Debug\net9.0\Teste_Calculadora.pdb
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\obj\Debug\net9.0\Teste_Calculadora.genruntimeconfig.cache
+C:\Users\ead_dev\Desktop\NovaPasta(5)\projeto_final\obj\Debug\net9.0\ref\Teste_Calculadora.dll
